@@ -1,6 +1,7 @@
 <div align="center">
   
-dairy-wisepro-6nzr.vercel.app
+ 🌐 <b>Live Demo:</b> <a href="https://dairy-wisepro-6nzr.vercel.app/"><b>fairlend-ai-h6v5.onrender.com</b></a>
+
   
 # 🥛 DairyOS Pro
 
