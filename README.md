@@ -105,12 +105,5 @@ Local dairy distributors often run on paper registers, phone calls and WhatsApp 
 3. [API_DOCUMENTATION.md](./API_DOCUMENTATION.md): REST endpoints and ML API
 4. [TROUBLESHOOTING.md](./TROUBLESHOOTING.md): common issues and fixes
 
----
-
-## 🔐 Demo Access
-
-<!-- TODO: add demo owner/customer credentials if the demo is public, or delete this section -->
-
----
 
 
