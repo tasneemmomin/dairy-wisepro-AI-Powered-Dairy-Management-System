@@ -113,16 +113,4 @@ Local dairy distributors often run on paper registers, phone calls and WhatsApp 
 
 ---
 
-## 👥 Team
 
-<!-- TODO: add your name, role and GitHub link -->
-
-| **Name** | **Role** | **Profile** |
-| --- | --- | --- |
-| | | |
-
----
-
-## ⚖️ Disclaimer
-
-<!-- TODO: add a short note, e.g. whether this is a demo or a live production system, and not to enter real customer data in the public demo -->
